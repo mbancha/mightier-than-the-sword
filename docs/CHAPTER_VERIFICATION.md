@@ -31,3 +31,8 @@ locations are displayed and clicking one adds exactly one new book. Inspected
 artifacts/book-placement.png; targets are visually distinct and aligned with the
 map, with pan/scroll available for the expanded layout. Existing turn/bot/privacy
 smoke checks also pass. This supersedes the earlier approval-capacity blockage.
+
+
+## Plot Line graphic (2026-12-01)
+
+The original PNG from Art Assets v2 is available at [public/art/plot-line.png](../public/art/plot-line.png). The README, generated rules Components section, and Chapter specification link to it. npm test passed all 149 tests and npm run build passed.

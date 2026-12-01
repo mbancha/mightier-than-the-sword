@@ -2,6 +2,7 @@ import fs from 'node:fs';
 const c = JSON.parse(fs.readFileSync('src/data/content.json', 'utf8')).redesign;
 let text =
   '# Mightier than the Sword — Chapters edition\n\nDigital playtest content. PnP remains on its previous edition.\n\nSee CHAPTER_SPEC.md for confirmed rules and proposed operational defaults.\n\n';
+text += '## Components\n\n- [Plot Line graphic](../public/art/plot-line.png) from Art Assets v2.\n\n';
 text += '## Base rules\n\n' + c.baseRules.join('\n\n') + '\n\n';
 for (const [title, items] of [
   ['Characters', c.characters],

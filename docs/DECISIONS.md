@@ -211,3 +211,7 @@ Remembered now checks the conflict-start bookmark absence. Legacy print catalogs
 are historical and unchanged. 149 tests and build pass. The extended browser
 placement check was added but could not run because automatic approval review
 failed twice due to model capacity; no browser verification claimed for this edit.
+
+## Plot Line artwork (2026-12-01)
+
+Add the [Plot Line graphic](../public/art/plot-line.png) from Art Assets v2 to the repository and list it in the Chapters components and rules references.
