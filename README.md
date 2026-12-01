@@ -11,3 +11,5 @@ Players race for three books at two players or two books at three/four players. 
 Use npm test, npm run build, npm run smoke. The smoke journey generates desktop/tablet screenshots in artifacts. Saves are private and edition-specific. Undo cannot undo knowledge. The bot accepts only an allowlisted player view.
 
 Print files remain the prior edition pending a separate print-sync request. No deployment is implied by this local implementation.
+
+The [Plot Line graphic](public/art/plot-line.png) from Art Assets v2 is listed under [Components](docs/RULES.md#components).

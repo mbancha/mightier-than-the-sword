@@ -4,6 +4,10 @@ Digital playtest content. PnP remains on its previous edition.
 
 See CHAPTER_SPEC.md for confirmed rules and proposed operational defaults.
 
+## Components
+
+- [Plot Line graphic](../public/art/plot-line.png) from Art Assets v2.
+
 ## Base rules
 
 Whenever an Inkling is moved from one space to another, it doesn't trigger the rewards of the new space.

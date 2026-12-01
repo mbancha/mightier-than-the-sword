@@ -10,6 +10,7 @@ The designer's rules below supersede the old digital rules. New names, powers, c
 
 ### Components, setup, and victory
 
+- [Plot Line graphic](../public/art/plot-line.png) from Art Assets v2.
 - Keep the three sets: Voyages, Epics, Gothic Horror. Each has three books, three characters, five Subplot designs, and three Twist designs in this proposal.
 - Shuffle each set's books independently; take one per set for the starting three-book map. Shuffle the six remaining books together.
 - Every new book, including starting books, receives a random face-up bookmark in its upper-right corner. Bookmarks look like bookmarks and each has one power.
